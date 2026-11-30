@@ -72,7 +72,12 @@ function searchTranslationsFor(locale) {
   }
 }
 
+// This fork is served from GitHub Pages as a project site (lusiem.github.io/Lertaro/), not a domain root.
+// VitePress prefixes markdown links and assets with it; raw paths in `head` and components must add it.
+const base = '/Lertaro/'
+
 export default defineConfig({
+  base,
   title: 'Lertaro',
   description: 'High-performance, extensible search utility for Windows / 高性能、可扩展的 Windows 全局检索系统',
   lastUpdated: true,
@@ -99,7 +104,7 @@ export default defineConfig({
     },
   },
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}logo.svg` }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:image', content: 'https://lertaro.github.io/logo.svg' }],
     ['meta', { name: 'twitter:card', content: 'summary' }],
@@ -110,8 +115,8 @@ export default defineConfig({
       (function() {
         var lang = navigator.language || navigator.userLanguage;
         // If browser language is Chinese and we are at the root homepage, redirect to the Chinese site /zh-CN/
-        if (lang && lang.indexOf('zh') === 0 && (window.location.pathname === '/' || window.location.pathname === '/index.html')) {
-          window.location.pathname = '/zh-CN/';
+        if (lang && lang.indexOf('zh') === 0 && (window.location.pathname === '${base}' || window.location.pathname === '${base}index.html')) {
+          window.location.pathname = '${base}zh-CN/';
         }
       })();
       `,

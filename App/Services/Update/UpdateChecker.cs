@@ -20,16 +20,14 @@ public class UpdateChecker
     // allowed to hand the user's token to (see UpdateInstaller.IsGitLabAddress).
     internal const string GitLabHost = "gitlab.com";
 
-    // Asked in this order, and both are asked even once the first answers: the two pipelines throttle
-    // independently (36h each, and GitLab's additionally needs a self-hosted runner that may be offline),
-    // so either line can be the one holding the newer tag. A tie keeps the earlier entry, i.e. GitHub.
-    // Whether the GitLab one is asked at all depends on the user's token -- see UsableSources.
+    // Asked in this order, every one even once the first answers; a tie keeps the earlier entry.
+    // ponytail: this fork publishes only to GitHub and signs with its own key, so upstream's GitLab line
+    // (Mikachu2333/lertaro) is dropped -- its packages would fail this build's signature check anyway. The
+    // GitLab parsing/token code stays, unused, to keep upstream merges clean; to publish a GitLab line again,
+    // add its ReleaseSource back here.
     private static readonly ReleaseSource[] Sources =
     [
-        new ReleaseSource("https://api.github.com/repos/Lertaro/Lertaro/releases/latest", true),
-        // The project path has to be percent-encoded to address it through the API. `permalink/latest` is
-        // the release published most recently, which is what the GitHub endpoint answers with.
-        new ReleaseSource($"https://{GitLabHost}/api/v4/projects/Mikachu2333%2Flertaro/releases/permalink/latest", false),
+        new ReleaseSource("https://api.github.com/repos/lusiem/Lertaro/releases/latest", true),
     ];
 
     private static readonly JsonSerializerOptions JsonOptions = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };

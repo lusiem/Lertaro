@@ -1,6 +1,6 @@
-# Workflow for building VitePress and deploying to lertaro.github.io repo
+# Workflow for building VitePress and deploying it to this repository's own GitHub Pages site
 #
-name: Deploy VitePress site to Pages Repo
+name: Deploy VitePress site to Pages
 
 on:
   push:
@@ -12,11 +12,21 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; a newer push supersedes a queued one but never cancels one in flight.
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -38,10 +48,11 @@ jobs:
         run: npm run site:build
         working-directory: Site
 
-      - name: Deploy to lertaro.github.io
-        uses: peaceiris/actions-gh-pages@v4
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
         with:
-          personal_token: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
-          external_repository: Lertaro/lertaro.github.io
-          publish_dir: Site/.vitepress/dist
-          publish_branch: main
+          path: Site/.vitepress/dist
+
+      - name: Deploy to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v5

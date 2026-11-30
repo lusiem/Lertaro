@@ -69,16 +69,15 @@ public sealed class UpdateCheckerTests
     }
 
     [TestMethod]
-    public void UsableSources_AConfiguredToken_AsksBothLinesGitHubFirst()
+    public void UsableSources_AConfiguredToken_StillAsksOnlyThisForksGitHubLine()
     {
+        // The fork signs with its own key, so upstream's GitLab line must never be asked: its packages
+        // would be offered and then fail verification. A leftover GitLab token changes nothing.
         var sources = UpdateChecker.UsableSources("glpat-abc123").ToList();
 
-        Assert.HasCount(2, sources);
+        Assert.HasCount(1, sources);
         Assert.IsTrue(sources[0].IsGitHub);
-        Assert.IsFalse(sources[1].IsGitHub);
-
-        // The token belongs on the GitLab request only; the record carries the URL the header is added to.
-        StringAssert.Contains(sources[1].Url, "gitlab.com");
+        Assert.AreEqual("https://api.github.com/repos/lusiem/Lertaro/releases/latest", sources[0].Url);
     }
 
     [TestMethod]

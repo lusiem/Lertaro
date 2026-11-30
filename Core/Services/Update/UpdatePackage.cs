@@ -26,8 +26,8 @@ public static class UpdatePackage
 
     private const string PUBLIC_KEY_PEM =
         "-----BEGIN PUBLIC KEY-----\n" +
-        "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAECyQKsTSB7acORVhArrbyntjoOlWz\n" +
-        "728N2Wa5f3VW6saX56uU1msbjYh5R1bk84GpSuosNCm5xKbbrqrSikdOdw==\n" +
+        "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEvErVZuROcqnhUAm2+CEQy8ceAIXN\n" +
+        "StmXnjCF5560NHWlNM+5hduTAAwUKyoFV/DM04W906JHaCKzN57O0gJaGg==\n" +
         "-----END PUBLIC KEY-----";
 
     /// <summary>
