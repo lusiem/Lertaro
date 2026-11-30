@@ -34,7 +34,7 @@ onUnmounted(() => {
       <!-- Main Action (Installer Link) -->
       <a 
         class="main-action-btn"
-        href="https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Setup.exe"
+        href="https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Setup.exe"
       >
         <span class="icon">💾</span>
         <span>{{ t('downloadMain') }}</span>
@@ -64,7 +64,7 @@ onUnmounted(() => {
         <div class="menu-section">{{ t('downloadX64Section') }}</div>
 
         <a
-          href="https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Setup.exe"
+          href="https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Setup.exe"
           class="menu-item"
         >
           <span class="item-icon">💾</span>
@@ -75,7 +75,7 @@ onUnmounted(() => {
         </a>
 
         <a
-          href="https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Portable.zip"
+          href="https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Portable.zip"
           class="menu-item"
         >
           <span class="item-icon">📦</span>
@@ -90,7 +90,7 @@ onUnmounted(() => {
         <div class="menu-section">{{ t('downloadArmSection') }}</div>
 
         <a
-          href="https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Setup-arm64.exe"
+          href="https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Setup-arm64.exe"
           class="menu-item compact"
         >
           <span class="item-icon">💾</span>
@@ -100,7 +100,7 @@ onUnmounted(() => {
         </a>
 
         <a
-          href="https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Portable-arm64.zip"
+          href="https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Portable-arm64.zip"
           class="menu-item compact"
         >
           <span class="item-icon">📦</span>

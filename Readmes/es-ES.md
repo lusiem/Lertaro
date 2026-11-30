@@ -7,11 +7,11 @@
 [English](../README.md) | [简体中文](zh-CN.md) | [繁體中文（香港）](zh-HK.md) | [繁體中文（台灣）](zh-TW.md) | [日本語](ja-JP.md) | [한국어](ko-KR.md) | Español
 
 > [!CAUTION]
-> **Aviso de seguridad: descarga Lertaro únicamente desde fuentes oficiales.** Por tu seguridad, descarga Lertaro únicamente desde el repositorio oficial, el sitio web oficial y [GitHub Releases](https://github.com/Lertaro/Lertaro/releases). No descargues ni ejecutes archivos provenientes de fuentes o repositorios no verificados.
+> **Aviso de seguridad: descarga Lertaro únicamente desde fuentes oficiales.** Por tu seguridad, descarga Lertaro únicamente desde el repositorio oficial, el sitio web oficial y [GitHub Releases](https://github.com/lusiem/Lertaro/releases). No descargues ni ejecutes archivos provenientes de fuentes o repositorios no verificados.
 
 Lertaro es una alternativa de código abierto a **Listary** y **Everything**: un buscador y lanzador de productividad para Windows, construido sobre **.NET 10 (WPF)**. Indexa las unidades locales leyendo el **USN Journal** y el $MFT de NTFS, así que las búsquedas responden en milisegundos con un consumo de memoria y CPU bajo.
 
-📖 **[Documentación Completa, Manual de Usuario y Manual de Desarrollador](https://lertaro.github.io/es-ES/)**
+📖 **[Documentación Completa, Manual de Usuario y Manual de Desarrollador](https://lusiem.github.io/Lertaro/es-ES/)**
 
 ## Características Principales
 
@@ -23,18 +23,18 @@ Lertaro es una alternativa de código abierto a **Listary** y **Everything**: un
 - 🧩 **SDK de Plugins Abierto y Puente de Ecosistema** —— Contratos limpios en C# .NET 10 para proveedores de búsqueda, alias, acciones y columnas personalizadas, además de compatibilidad con plugins de la comunidad Flow Launcher.
 - 🛡️ **Aislamiento de 3 Procesos y Privacidad Offline** —— El servicio SYSTEM (`Lertaro.Service`), la interfaz WPF (`Lertaro.App`) y el proceso auxiliar de gancho (`Lertaro.Service --hook`) están estrictamente aislados. 100% local y sin telemetría.
 
-Consulta el **[Manual de Usuario](https://lertaro.github.io/es-ES/user-guide/)** para sintaxis de búsqueda y atajos; consulta el **[Manual de Desarrollador](https://lertaro.github.io/es-ES/dev-guide/)** para arquitectura y referencia del SDK.
+Consulta el **[Manual de Usuario](https://lusiem.github.io/Lertaro/es-ES/user-guide/)** para sintaxis de búsqueda y atajos; consulta el **[Manual de Desarrollador](https://lusiem.github.io/Lertaro/es-ES/dev-guide/)** para arquitectura y referencia del SDK.
 
 ## Descarga
 
-Obtén la última versión en la [página oficial](https://lertaro.github.io/es-ES/) o directamente:
+Obtén la última versión en la [página oficial](https://lusiem.github.io/Lertaro/es-ES/) o directamente:
 
 - **x64 (Intel / AMD)**
-  - [Instalador (Lertaro-Setup.exe)](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Setup.exe) —— Recomendado, incluye el servicio en segundo plano.
-  - [Portable (Lertaro-Portable.zip)](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Portable.zip) —— Sin instalación, descomprimir y ejecutar.
+  - [Instalador (Lertaro-Setup.exe)](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Setup.exe) —— Recomendado, incluye el servicio en segundo plano.
+  - [Portable (Lertaro-Portable.zip)](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Portable.zip) —— Sin instalación, descomprimir y ejecutar.
 - **ARM64 (Nativo para Snapdragon / Windows on ARM)**
-  - [Instalador (Lertaro-Setup-arm64.exe)](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Setup-arm64.exe) —— Recomendado para dispositivos ARM.
-  - [Portable (Lertaro-Portable-arm64.zip)](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Portable-arm64.zip) —— Versión portable nativa para ARM.
+  - [Instalador (Lertaro-Setup-arm64.exe)](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Setup-arm64.exe) —— Recomendado para dispositivos ARM.
+  - [Portable (Lertaro-Portable-arm64.zip)](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Portable-arm64.zip) —— Versión portable nativa para ARM.
 
 ## Compilación desde el Código Fuente
 
@@ -43,7 +43,7 @@ Requisitos: Windows 10/11, .NET 10 SDK, Visual Studio 2022 o JetBrains Rider, y 
 - `build_and_run.bat` —— Recompila App/Core/Service/plugins y reinicia todo localmente para desarrollo.
 - `make.bat` —— Genera los paquetes de Release para x64 y ARM64 en el directorio `dist/`.
 
-Consulta el **[Manual de Desarrollador](https://lertaro.github.io/es-ES/dev-guide/)** para la arquitectura completa y el SDK de plugins.
+Consulta el **[Manual de Desarrollador](https://lusiem.github.io/Lertaro/es-ES/dev-guide/)** para la arquitectura completa y el SDK de plugins.
 
 ## Licencia
 

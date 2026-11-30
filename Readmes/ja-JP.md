@@ -7,11 +7,11 @@
 [English](../README.md) | [简体中文](zh-CN.md) | [繁體中文（香港）](zh-HK.md) | [繁體中文（台灣）](zh-TW.md) | 日本語 | [한국어](ko-KR.md) | [Español](es-ES.md)
 
 > [!CAUTION]
-> **セキュリティ警告：公式ソースのみから Lertaro をダウンロードしてください。** 安全のため、Lertaro は公式リポジトリ、公式ウェブサイト、[GitHub Releases](https://github.com/Lertaro/Lertaro/releases) からのみダウンロードしてください。未確認のソースやリポジトリからファイルをダウンロードしたり実行したりしないでください。
+> **セキュリティ警告：公式ソースのみから Lertaro をダウンロードしてください。** 安全のため、Lertaro は公式リポジトリ、公式ウェブサイト、[GitHub Releases](https://github.com/lusiem/Lertaro/releases) からのみダウンロードしてください。未確認のソースやリポジトリからファイルをダウンロードしたり実行したりしないでください。
 
 Lertaro は **Listary** や **Everything** に代わるオープンソースのファイル検索・ランチャーツールです（**.NET 10 (WPF)** 製、Windows 向け）。NTFS の **USN ジャーナル** と $MFT を直接読み取ってローカルドライブをインデックスし、ミリ秒単位で結果を返します。リソース消費もわずかです。
 
-📖 **[完全ドキュメント・ユーザーマニュアル・開発者マニュアル](https://lertaro.github.io/ja-JP/)**
+📖 **[完全ドキュメント・ユーザーマニュアル・開発者マニュアル](https://lusiem.github.io/Lertaro/ja-JP/)**
 
 ## 主な特徴
 
@@ -23,18 +23,18 @@ Lertaro は **Listary** や **Everything** に代わるオープンソースの�
 - 🧩 **オープンなプラグイン SDK とエコシステム連携** —— .NET 10 による型安全な公式 C# SDK に加え、Flow Launcher コミュニティプラグインとの互換性も確保。
 - 🛡️ **3 プロセス分離と完全ローカルプライバシー** —— SYSTEM サービス（`Lertaro.Service`）、WPF アプリ（`Lertaro.App`）、UIPI 権限を越えるフック補助プロセス（`Lertaro.Service --hook`）を厳格に分離。テレメトリを一切送信しません。
 
-検索構文、全ショートカットキー、設定オプションの詳細は[ユーザーマニュアル](https://lertaro.github.io/ja-JP/user-guide/)を、アーキテクチャおよびプラグイン SDK の詳細は[開発者マニュアル](https://lertaro.github.io/ja-JP/dev-guide/)をご覧ください。
+検索構文、全ショートカットキー、設定オプションの詳細は[ユーザーマニュアル](https://lusiem.github.io/Lertaro/ja-JP/user-guide/)を、アーキテクチャおよびプラグイン SDK の詳細は[開発者マニュアル](https://lusiem.github.io/Lertaro/ja-JP/dev-guide/)をご覧ください。
 
 ## ダウンロード
 
-最新リリースは[公式ホームページ](https://lertaro.github.io/ja-JP/)または以下から直接取得できます：
+最新リリースは[公式ホームページ](https://lusiem.github.io/Lertaro/ja-JP/)または以下から直接取得できます：
 
 - **x64 版（Intel / AMD プロセッサ）**
-  - [インストーラー (Lertaro-Setup.exe)](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Setup.exe) —— 推奨、バックグラウンドサービスに対応。
-  - [ポータブル版 (Lertaro-Portable.zip)](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Portable.zip) —— インストール不要、解凍してすぐに実行可能。
+  - [インストーラー (Lertaro-Setup.exe)](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Setup.exe) —— 推奨、バックグラウンドサービスに対応。
+  - [ポータブル版 (Lertaro-Portable.zip)](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Portable.zip) —— インストール不要、解凍してすぐに実行可能。
 - **ARM64 ネイティブ版（Snapdragon / Windows on ARM デバイス）**
-  - [インストーラー (Lertaro-Setup-arm64.exe)](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Setup-arm64.exe) —— ARM デバイス推奨。
-  - [ポータブル版 (Lertaro-Portable-arm64.zip)](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Portable-arm64.zip) —— ARM ネイティブポータブル版。
+  - [インストーラー (Lertaro-Setup-arm64.exe)](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Setup-arm64.exe) —— ARM デバイス推奨。
+  - [ポータブル版 (Lertaro-Portable-arm64.zip)](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Portable-arm64.zip) —— ARM ネイティブポータブル版。
 
 ## ソースからのビルド
 
@@ -43,7 +43,7 @@ Lertaro は **Listary** や **Everything** に代わるオープンソースの�
 - `build_and_run.bat` —— App/Core/Service/プラグインをリビルドし、ローカルで再起動します。
 - `make.bat` —— `dist/` ディレクトリに x64 および ARM64 の Release ビルド（インストーラーおよびポータブル版）を生成します。
 
-詳細なアーキテクチャ設計とプラグイン SDK については[開発者マニュアル](https://lertaro.github.io/ja-JP/dev-guide/)をご参照ください。
+詳細なアーキテクチャ設計とプラグイン SDK については[開発者マニュアル](https://lusiem.github.io/Lertaro/ja-JP/dev-guide/)をご参照ください。
 
 ## ライセンス
 

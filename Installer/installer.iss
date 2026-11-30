@@ -4,7 +4,7 @@
 
 #define AppName "Lertaro"
 #define AppPublisher "Lertaro developer"
-#define AppURL "https://lertaro.github.io/"
+#define AppURL "https://lusiem.github.io/Lertaro/"
 #define AppExeName "Lertaro.App.exe"
 #define ServiceExeName "Lertaro.Service.exe"
 #define ServiceName "LertaroService"

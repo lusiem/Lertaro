@@ -7,11 +7,11 @@
 [English](../README.md) | 简体中文 | [繁體中文（香港）](zh-HK.md) | [繁體中文（台灣）](zh-TW.md) | [日本語](ja-JP.md) | [한국어](ko-KR.md) | [Español](es-ES.md)
 
 > [!CAUTION]
-> **安全警告：请仅从官方来源下载 Lertaro。** 为确保安全，请仅从官方仓库、官方网站和 [GitHub Releases](https://github.com/Lertaro/Lertaro/releases) 下载 Lertaro。请勿下载或运行来自未经验证的来源或仓库的文件。
+> **安全警告：请仅从官方来源下载 Lertaro。** 为确保安全，请仅从官方仓库、官方网站和 [GitHub Releases](https://github.com/lusiem/Lertaro/releases) 下载 Lertaro。请勿下载或运行来自未经验证的来源或仓库的文件。
 
 Lertaro 是面向 Windows 的开源文件搜索与效率启动工具，基于 .NET 10 / WPF。通过后台索引快速查找文件、文件夹和应用，并将搜索、预览与目录跳转融入日常工作。
 
-[用户手册](https://lertaro.github.io/zh-CN/user-guide/) · [开发手册](https://lertaro.github.io/zh-CN/dev-guide/) · [发布下载](https://github.com/Lertaro/Lertaro/releases) · [问题反馈](https://github.com/Lertaro/Lertaro/issues)
+[用户手册](https://lusiem.github.io/Lertaro/zh-CN/user-guide/) · [开发手册](https://lusiem.github.io/Lertaro/zh-CN/dev-guide/) · [发布下载](https://github.com/lusiem/Lertaro/releases) · [问题反馈](https://github.com/lusiem/Lertaro/issues)
 
 ## 主要功能
 
@@ -31,21 +31,21 @@ Lertaro 是面向 Windows 的开源文件搜索与效率启动工具，基于 .N
 
 支持 **Windows 10 / 11，x64 与 ARM64**。运行需要对应架构的 **.NET 10 Desktop Runtime**；安装器会检测并补装，便携版可运行随包的 `install-dotnet-runtime.bat` 安装。
 
-请从本仓库的 [GitHub Releases](https://github.com/Lertaro/Lertaro/releases) 获取官方发布包：
+请从本仓库的 [GitHub Releases](https://github.com/lusiem/Lertaro/releases) 获取官方发布包：
 
 | 架构 | 安装版（推荐） | 便携版 |
 | --- | --- | --- |
-| x64（Intel / AMD） | [Lertaro-Setup.exe](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Setup.exe) | [Lertaro-Portable.zip](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Portable.zip) |
-| ARM64（Windows on ARM） | [Lertaro-Setup-arm64.exe](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Setup-arm64.exe) | [Lertaro-Portable-arm64.zip](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Portable-arm64.zip) |
+| x64（Intel / AMD） | [Lertaro-Setup.exe](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Setup.exe) | [Lertaro-Portable.zip](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Portable.zip) |
+| ARM64（Windows on ARM） | [Lertaro-Setup-arm64.exe](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Setup-arm64.exe) | [Lertaro-Portable-arm64.zip](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Portable-arm64.zip) |
 
-安装版运行安装器，便携版完整解压后运行 `Lertaro.App.exe`。首次启动需要管理员确认以安装索引服务。便携版安装服务后，更新或删除程序目录也需要管理员权限；删除前先运行 `portable-cleanup.bat` 清理服务。详见[快速上手](https://lertaro.github.io/zh-CN/user-guide/getting-started)。
+安装版运行安装器，便携版完整解压后运行 `Lertaro.App.exe`。首次启动需要管理员确认以安装索引服务。便携版安装服务后，更新或删除程序目录也需要管理员权限；删除前先运行 `portable-cleanup.bat` 清理服务。详见[快速上手](https://lusiem.github.io/Lertaro/zh-CN/user-guide/getting-started)。
 
 ### 使用 Scoop
 
 已安装 [Scoop](https://scoop.sh/) 后，先在普通 PowerShell 终端添加官方 bucket：
 
 ```powershell
-scoop bucket add lertaro https://github.com/Lertaro/Lertaro
+scoop bucket add lertaro https://github.com/lusiem/Lertaro
 ```
 
 然后在同一用户的**管理员 PowerShell 终端**中安装：
@@ -92,25 +92,25 @@ Scoop、手动安装和 WinGet 共用一份安装，应选择一个渠道维护�
 lff --search 'report' --limit 20
 ```
 
-更多用法：[搜索语法](https://lertaro.github.io/zh-CN/user-guide/search-syntax) · [快捷键](https://lertaro.github.io/zh-CN/user-guide/hotkeys) · [命令行](https://lertaro.github.io/zh-CN/user-guide/cli) · [故障排查](https://lertaro.github.io/zh-CN/user-guide/troubleshooting)
+更多用法：[搜索语法](https://lusiem.github.io/Lertaro/zh-CN/user-guide/search-syntax) · [快捷键](https://lusiem.github.io/Lertaro/zh-CN/user-guide/hotkeys) · [命令行](https://lusiem.github.io/Lertaro/zh-CN/user-guide/cli) · [故障排查](https://lusiem.github.io/Lertaro/zh-CN/user-guide/troubleshooting)
 
 ## 从源码构建
 
 在 Windows 上安装 .NET 10 SDK，获取源码后运行：
 
 ```powershell
-git clone https://github.com/Lertaro/Lertaro.git
+git clone https://github.com/lusiem/Lertaro.git
 cd Lertaro
 .\build_and_run.bat
 ```
 
 该脚本会停止正在运行的 Lertaro 界面和服务，编译 App、Service、CLI 与插件，再启动开发版本。
 
-发布打包使用 `make.bat`，还需 PowerShell 7、64 位 Inno Setup 7，以及与更新器公钥匹配的 `LERTARO_SIGNING_KEY`。它在 `dist/` 生成两个架构的安装器、便携包和签名；配置方法见[发布链路](../dev-docs/gitlab-self-hosted-runner.md)，插件开发见[开发手册](https://lertaro.github.io/zh-CN/dev-guide/)。
+发布打包使用 `make.bat`，还需 PowerShell 7、64 位 Inno Setup 7，以及与更新器公钥匹配的 `LERTARO_SIGNING_KEY`。它在 `dist/` 生成两个架构的安装器、便携包和签名；配置方法见[发布链路](../dev-docs/gitlab-self-hosted-runner.md)，插件开发见[开发手册](https://lusiem.github.io/Lertaro/zh-CN/dev-guide/)。
 
 ## 反馈与贡献
 
-欢迎提交 [Issue](https://github.com/Lertaro/Lertaro/issues) 或 Pull Request。报告问题时请附版本号、Windows 版本与架构、安装方式、复现步骤和相关日志；开发前可查阅[维护文档](../dev-docs/README.md)。
+欢迎提交 [Issue](https://github.com/lusiem/Lertaro/issues) 或 Pull Request。报告问题时请附版本号、Windows 版本与架构、安装方式、复现步骤和相关日志；开发前可查阅[维护文档](../dev-docs/README.md)。
 
 ## 许可证
 

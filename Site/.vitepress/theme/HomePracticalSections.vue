@@ -440,7 +440,7 @@ const content = computed(() => {
       </div>
 
       <div class="comm-grid">
-        <a href="https://github.com/Lertaro/Lertaro" target="_blank" rel="noreferrer" class="comm-card">
+        <a href="https://github.com/lusiem/Lertaro" target="_blank" rel="noreferrer" class="comm-card">
           <div class="comm-icon">⭐</div>
           <div class="comm-info">
             <h3 class="comm-name">{{ content.commGithubTitle }}</h3>
@@ -448,7 +448,7 @@ const content = computed(() => {
           </div>
         </a>
 
-        <a href="https://github.com/Lertaro/Lertaro/issues" target="_blank" rel="noreferrer" class="comm-card">
+        <a href="https://github.com/lusiem/Lertaro/issues" target="_blank" rel="noreferrer" class="comm-card">
           <div class="comm-icon">💬</div>
           <div class="comm-info">
             <h3 class="comm-name">{{ content.commIssuesTitle }}</h3>

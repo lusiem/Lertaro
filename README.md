@@ -7,11 +7,11 @@
 English | [简体中文](Readmes/zh-CN.md) | [繁體中文（香港）](Readmes/zh-HK.md) | [繁體中文（台灣）](Readmes/zh-TW.md) | [日本語](Readmes/ja-JP.md) | [한국어](Readmes/ko-KR.md) | [Español](Readmes/es-ES.md)
 
 > [!CAUTION]
-> **Security notice: download Lertaro only from official sources.** For your security, download Lertaro only from the official repository, website, and [GitHub Releases](https://github.com/Lertaro/Lertaro/releases). Do not download or run files from unverified sources or repositories.
+> **Security notice: download Lertaro only from official sources.** For your security, download Lertaro only from the official repository, website, and [GitHub Releases](https://github.com/lusiem/Lertaro/releases). Do not download or run files from unverified sources or repositories.
 
 Lertaro is an open-source file search and productivity launcher for Windows, built with .NET 10 / WPF. A background index helps you find files, folders, and applications, with search, previews, and folder navigation built into your daily workflow.
 
-[User manual](https://lertaro.github.io/user-guide/) · [Developer manual](https://lertaro.github.io/dev-guide/) · [Releases](https://github.com/Lertaro/Lertaro/releases) · [Report an issue](https://github.com/Lertaro/Lertaro/issues)
+[User manual](https://lusiem.github.io/Lertaro/user-guide/) · [Developer manual](https://lusiem.github.io/Lertaro/dev-guide/) · [Releases](https://github.com/lusiem/Lertaro/releases) · [Report an issue](https://github.com/lusiem/Lertaro/issues)
 
 ## Features
 
@@ -31,21 +31,21 @@ Local file indexing and search work offline. Web search, translation, and update
 
 Supports **Windows 10 / 11 on x64 and ARM64**. The app requires the matching **.NET 10 Desktop Runtime**. The installer detects and installs it when needed; portable users can run the included `install-dotnet-runtime.bat`.
 
-Download official packages from this repository's [GitHub Releases](https://github.com/Lertaro/Lertaro/releases):
+Download official packages from this repository's [GitHub Releases](https://github.com/lusiem/Lertaro/releases):
 
 | Architecture | Installer (recommended) | Portable |
 | --- | --- | --- |
-| x64 (Intel / AMD) | [Lertaro-Setup.exe](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Setup.exe) | [Lertaro-Portable.zip](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Portable.zip) |
-| ARM64 (Windows on ARM) | [Lertaro-Setup-arm64.exe](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Setup-arm64.exe) | [Lertaro-Portable-arm64.zip](https://github.com/Lertaro/Lertaro/releases/latest/download/Lertaro-Portable-arm64.zip) |
+| x64 (Intel / AMD) | [Lertaro-Setup.exe](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Setup.exe) | [Lertaro-Portable.zip](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Portable.zip) |
+| ARM64 (Windows on ARM) | [Lertaro-Setup-arm64.exe](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Setup-arm64.exe) | [Lertaro-Portable-arm64.zip](https://github.com/lusiem/Lertaro/releases/latest/download/Lertaro-Portable-arm64.zip) |
 
-Run the installer, or fully extract the portable ZIP and launch `Lertaro.App.exe`. The first launch requests administrator approval to install the indexing service. Once the service is installed, updating or deleting a portable installation also requires administrator rights; run `portable-cleanup.bat` to remove the service before deleting the folder. See [Getting started](https://lertaro.github.io/user-guide/getting-started).
+Run the installer, or fully extract the portable ZIP and launch `Lertaro.App.exe`. The first launch requests administrator approval to install the indexing service. Once the service is installed, updating or deleting a portable installation also requires administrator rights; run `portable-cleanup.bat` to remove the service before deleting the folder. See [Getting started](https://lusiem.github.io/Lertaro/user-guide/getting-started).
 
 ### Using Scoop
 
 With [Scoop](https://scoop.sh/) installed, add the official bucket in a regular PowerShell terminal:
 
 ```powershell
-scoop bucket add lertaro https://github.com/Lertaro/Lertaro
+scoop bucket add lertaro https://github.com/lusiem/Lertaro
 ```
 
 Then install from an **administrator PowerShell terminal under the same user account**:
@@ -92,25 +92,25 @@ Scoop, manual installation, and WinGet share one installation, so choose one cha
 lff --search 'report' --limit 20
 ```
 
-Learn more: [Search syntax](https://lertaro.github.io/user-guide/search-syntax) · [Shortcuts](https://lertaro.github.io/user-guide/hotkeys) · [CLI](https://lertaro.github.io/user-guide/cli) · [Troubleshooting](https://lertaro.github.io/user-guide/troubleshooting)
+Learn more: [Search syntax](https://lusiem.github.io/Lertaro/user-guide/search-syntax) · [Shortcuts](https://lusiem.github.io/Lertaro/user-guide/hotkeys) · [CLI](https://lusiem.github.io/Lertaro/user-guide/cli) · [Troubleshooting](https://lusiem.github.io/Lertaro/user-guide/troubleshooting)
 
 ## Build from source
 
 Install the .NET 10 SDK on Windows, then get the source and run:
 
 ```powershell
-git clone https://github.com/Lertaro/Lertaro.git
+git clone https://github.com/lusiem/Lertaro.git
 cd Lertaro
 .\build_and_run.bat
 ```
 
 This script stops the running Lertaro app and service, builds App, Service, CLI, and plugins, then launches the development build.
 
-Release packaging uses `make.bat` and additionally requires PowerShell 7, 64-bit Inno Setup 7, and a `LERTARO_SIGNING_KEY` matching the updater's public key. It produces installers, portable ZIPs, and signatures for both architectures in `dist/`. See the [release guide](dev-docs/gitlab-self-hosted-runner.md) (Chinese) for configuration and the [developer manual](https://lertaro.github.io/dev-guide/) for plugin development.
+Release packaging uses `make.bat` and additionally requires PowerShell 7, 64-bit Inno Setup 7, and a `LERTARO_SIGNING_KEY` matching the updater's public key. It produces installers, portable ZIPs, and signatures for both architectures in `dist/`. See the [release guide](dev-docs/gitlab-self-hosted-runner.md) (Chinese) for configuration and the [developer manual](https://lusiem.github.io/Lertaro/dev-guide/) for plugin development.
 
 ## Feedback and contributions
 
-[Issues](https://github.com/Lertaro/Lertaro/issues) and pull requests are welcome. Include the app version, Windows version and architecture, installation method, reproduction steps, and relevant logs when reporting a bug. See the [maintainer documentation](dev-docs/README.md) (Chinese) before contributing.
+[Issues](https://github.com/lusiem/Lertaro/issues) and pull requests are welcome. Include the app version, Windows version and architecture, installation method, reproduction steps, and relevant logs when reporting a bug. See the [maintainer documentation](dev-docs/README.md) (Chinese) before contributing.
 
 ## License
 

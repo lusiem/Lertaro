@@ -32,7 +32,7 @@ winget upgrade --exact --id Lertaro.Lertaro
 [bucket/lertaro-np.json](../bucket/lertaro-np.json) 是自建 bucket 的安装器包，名称遵循 Scoop 非便携软件的 `-np` 约定。发布到默认分支后，用户先在普通终端添加 bucket，再在管理员终端执行全局安装：
 
 ```powershell
-scoop bucket add lertaro https://github.com/Lertaro/Lertaro
+scoop bucket add lertaro https://github.com/lusiem/Lertaro
 scoop install --global lertaro/lertaro-np
 scoop update --global lertaro-np
 scoop uninstall --global lertaro-np

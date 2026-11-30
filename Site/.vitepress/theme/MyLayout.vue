@@ -22,8 +22,8 @@ const localePrefix = () => (lang.value === 'en-US' ? '' : `/${lang.value}`)
           <p>{{ frontmatter.securityWarning.details }}</p>
         </div>
         <div class="security-warning-links">
-          <a href="https://github.com/Lertaro/Lertaro">github.com/Lertaro/Lertaro</a>
-          <a href="https://lertaro.github.io/">lertaro.github.io</a>
+          <a href="https://github.com/lusiem/Lertaro">github.com/lusiem/Lertaro</a>
+          <a href="https://lusiem.github.io/Lertaro/">lusiem.github.io/Lertaro</a>
         </div>
       </aside>
     </template>
